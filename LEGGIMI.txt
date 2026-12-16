@@ -1,0 +1,10 @@
+Sito di Rombo (pagine statiche, italiano e inglese col tasto IT/EN). Generato da Claude (scripts/site/build.py) dai testi legali
+dell'app (src/features/legal/texts.ts), dalla loro traduzione (scripts/site/legal_en.py) e dai dati delle carte d'esempio (scripts/site/cards.json):
+se cambiano, va rigenerato.
+Le immagini in img/ sono illustrazioni Rombo con i loghi rimossi, da foto Wikimedia Commons CC BY-SA (crediti nel piè di pagina).
+
+Pubblicazione gratuita con GitHub Pages:
+1. Crea un repository pubblico su github.com (es. "rombo-sito") e carica tutti i file di questa cartella (anche la cartella img).
+2. Settings > Pages > Branch: main, cartella / (root) > Save.
+3. Dopo un paio di minuti il sito è su https://<tuo-utente>.github.io/rombo-sito/
+   Link da dare agli store: .../privacy.html (privacy), .../elimina-account.html (eliminazione account).
